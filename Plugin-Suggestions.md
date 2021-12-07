@@ -1,0 +1,10 @@
+This list overlaps with the plugins listed in the issue tracker:
+
+* IFTTT/Zapier 
+* Zoom
+* Agreement Engine 
+* Telegram 
+* Stanford Participatory Budgeting
+* Pol.is 
+* Mastodon 
+* Decidim / Consult 
