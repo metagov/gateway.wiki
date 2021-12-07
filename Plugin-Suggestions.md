@@ -9,3 +9,4 @@ This list overlaps with the plugins listed in the issue tracker:
 * Mastodon 
 * Decidim / Consult 
 * newsletters: Google Groups, mailman, Substack, Medium Newsletters, Surveymonkey
+* [Perspective API](https://github.com/metagov/gateway/issues/60)
