@@ -8,3 +8,4 @@ This list overlaps with the plugins listed in the issue tracker:
 * Pol.is 
 * Mastodon 
 * Decidim / Consult 
+* newsletters: Google Groups, mailman, Substack, Medium Newsletters, Surveymonkey
