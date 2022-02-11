@@ -1,3 +1,13 @@
+## OpenCollective
+
+#### How do I create a test account for testing expenses?
+
+Accounts on opencollective.com need a bank account associated, so use staging.opencollective.com for testing. Make sure to switch the USE_STAGING variable in settings.py so that metagov is querying the staging URL.
+
+#### How do I set a project webhook?
+
+Project webhooks are hidden from the UI. To get there, go to the settings page and add /webhooks, ie: `https://www.opencollective.com/metagov-test-collective/projects/another-project/admin/webhooks`
+
 ## Loomio
 
 #### How do I create a poll on an existing discussion thread?
